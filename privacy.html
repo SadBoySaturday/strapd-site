@@ -8,135 +8,168 @@
 </head>
 <body>
   <header>
-    <nav><a href="./">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+    <nav><a href="./">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="delete-account.html">Delete Account</a></nav>
   </header>
   <main>
 
     <h1>Privacy Policy</h1>
-    <p class="muted">Effective date: November 3, 2026 (accounts update) · Earlier versions: November 3, 2026 (Apple Health on iPhone, subscriptions, push notifications, heart rate/elevation reads) and October 9, 2026. This update adds Strapd accounts (sign-in with Apple, Google or email) and in-app account deletion</p>
-    <div class="beta"><strong>Beta.</strong> Strapd is in a private, invite-only beta for adults in the United States. This policy describes the app as it works today and marks features that are still rolling out.</div>
-
-    <p>This policy explains how the Strapd app ("Strapd", "the app", "we", "us") handles your information. Strapd is operated by <strong>Westley Adelman</strong>, an individual in the United States. Contact: <a href="mailto:strapd@mail.grokbot.com">strapd@mail.grokbot.com</a>.</p>
-
-    <div class="card">
-      <h2 style="margin-top:0">The short version</h2>
-      <ul>
-        <li>Strapd shows your wearable and health data in one dashboard. That is the only thing we use it for.</li>
-        <li>Data you share from Health Connect is read on your phone and is <strong>not sent to our servers</strong>.</li>
-        <li>Brand sign-in is rolling out (Polar, Oura, Withings and Ultrahuman now; WHOOP later). If you sign in to a brand, it gives us a sign-in token. We keep it encrypted on our server and use it only to fetch your data when the app asks. We don't keep a copy of that data on our server; the only thing we keep about your data is a short “new data is ready” notice, deleted within 7 days.</li>
-        <li>We do not sell your data, show ads, or use advertising or analytics trackers.</li>
-        <li>You sign in with Apple, Google or your email. We keep your email (and your name if Apple or Google shares it) only to run your account.</li>
-        <li>You can disconnect any source, and delete your account and the app's data at any time from the app (Me → Delete account).</li>
-      </ul>
-    </div>
-
-    <h2>1. Information the app uses</h2>
-
-    <h3>a. Health and fitness data from Health Connect (Android)</h3>
-    <p>With your permission, the app <strong>reads</strong> these Health Connect data types: steps, active calories burned, total calories burned, heart rate, resting heart rate, heart rate variability, sleep sessions and stages, VO2 max, weight, body fat, exercise sessions, distance (total, not routes), elevation gained, oxygen saturation (SpO2), respiratory rate, blood glucose, and blood pressure. You choose which types to allow in Health Connect's permission screen, and you can change that at any time. The app <strong>never writes</strong> data to Health Connect.</p>
-    <p>We use this data only to show your dashboard, trends, comparisons with your own baseline, and where each number came from (for example, "from Garmin Connect"). The app reads it on your phone each time you open it. It is held in the app's memory while the app runs and is <strong>not uploaded to us or anyone else</strong>. To show the source of each number, the app also sees which apps wrote the data (their package names, such as <code>com.garmin.android.apps.connectmobile</code>).</p>
-    <p><strong>Health Connect Limited Use.</strong> The use of information received from Health Connect will adhere to the Health Connect Permissions policy, including the Limited Use requirements. In particular, we use Health Connect data only to provide the features you see in the app; we do not transfer it to third parties except with your explicit consent, for security purposes, to comply with law, or as part of a merger or acquisition; and we never transfer, sell or use it for advertising, for data brokers or information resellers, to determine credit-worthiness or for lending, or with any product that may qualify as a medical device.</p>
-
-    <h3>b. Apple Health (iPhone)</h3>
-    <p>On iPhone, with your permission, the app <strong>reads</strong> the matching Apple Health (HealthKit) data types (activity, workouts, heart rate, HRV, sleep, SpO2, calories, elevation and body measurements) on your phone, under the same rules as Health Connect above: it is not uploaded to our servers, and the app never writes to Apple Health. <strong>Data from Apple Health is never used for advertising or marketing, never sold, never shared with third parties for those purposes, and never stored in iCloud by us.</strong> You can change access anytime in iPhone Settings → Health → Data Access &amp; Devices.</p>
-
-    <h3>c. Brand accounts you sign in to (rolling out)</h3>
-    <p>Brand sign-in is rolling out during the beta, one brand at a time: <strong>Polar, Oura, Withings and Ultrahuman</strong> are available now. Until a brand is available, the app shows “Coming soon” for it and nothing below applies to that brand.</p>
-    <p>You will be able to connect a <strong>Polar, Oura, WHOOP, Withings or Ultrahuman</strong> account directly, without any third-party data aggregator. Garmin is supported only through Health Connect (section a); we do not offer Garmin account sign-in.</p>
-    <ul>
-      <li><strong>Sign-in:</strong> you sign in on the brand's own page (OAuth). We never see your brand password. You choose what to share on the brand's consent screen; we ask only for <strong>read access</strong> to the data the dashboard shows (for example sleep, readiness or recovery, heart rate, HRV, activity and workouts).</li>
-      <li><strong>Oura:</strong> we ask Oura for read access to <em>daily</em> summaries (sleep, readiness, activity, stress and resilience), <em>heart rate</em> (including daytime heart rate), <em>workouts</em>, <em>sessions</em> (such as meditation or breathing sessions you start in the Oura app) and <em>SpO2</em> (blood oxygen saturation during sleep) and <em>heart health</em> (Oura's cardiovascular age and VO2 max, maximal oxygen uptake). We don't ask for your email or personal information (age, height, weight) or tags.</li>
-      <li><strong>Withings:</strong> we ask Withings for read access to your <em>basic account info</em> (user.info, which Withings needs to identify the connection), <em>measurements</em> (user.metrics: weight and body composition, blood pressure, heart rate, ECG (electrocardiogram) results, SpO2 and temperature), <em>activity</em> (user.activity: steps, distance and calories) and <em>sleep</em> (user.sleepevents: sleep summaries and the Withings Sleep Score). Withings tells our server when new data is ready (a notice only, handled as below). Withings data is shown in the app as “Powered by Withings”. <strong>Withings hosts this data in its own cloud in the European Union</strong>, and our server reads it from there; Withings handles it under its own privacy policy.</li>
-      <li><strong>Ultrahuman:</strong> we ask Ultrahuman for read access to your <em>Ring data</em> (ring_data: sleep, Sleep Score, Recovery Index, Movement Index, heart rate, HRV, steps, temperature, SpO2 and VO2 max) and your <em>profile</em> (profile: your Ultrahuman user ID and time zone). We don't ask for CGM (glucose) data. Ultrahuman Healthcare Private Limited, a company in India, handles this data under its own privacy policy. Numbers read from your Ultrahuman account are not put on Share my week images.</li>
-      <li><strong>Tokens:</strong> the brand gives us an access token (and, for some brands, a refresh token). We store these tokens <strong>encrypted</strong> on our backend (hosted by Supabase) and use them <strong>only to fetch your own data</strong> from that brand. Tokens are never sent to your phone, shared, or used for anything else.</li>
-      <li><strong>Your data:</strong> brand data is fetched <strong>when the app asks for it</strong> (for example when you open or refresh the app) and passed straight to your phone. We do not keep a copy of your brand health data on our server. If a brand notifies us that new data is ready, we keep only that notice (which brand, which kind of data, and when), not the values, and delete it within 7 days. We also keep a small connection record (which brand, your account ID at that brand, whether it's connected, and when it was created, expires and was last used) so the app can show the connection; it's deleted when you disconnect.</li>
-      <li><strong>Disconnect:</strong> tapping <em>Disconnect</em> revokes our access at the brand where the brand supports it (Polar de-registers the connection; Oura, Withings and Ultrahuman revoke the token, and Withings also stops its new-data notices) and <strong>deletes the tokens</strong> from our server. The app also deletes that brand's data from your phone right away. <em>Delete my Strapd data</em> (in the app's Me tab) disconnects every brand account, deletes our tokens on the server and removes all Strapd data and settings from your phone. Where a brand has no way for us to revoke access, we delete the tokens and you can also remove Strapd in that brand's own app or website settings.</li>
-    </ul>
-    <p>Some brands only share data with a paid membership (for example Oura Membership). Your use of each brand is also governed by that brand's own privacy policy and terms.</p>
-
-    <h3>d. Your Strapd account</h3>
-    <p>You sign in to Strapd with <strong>Sign in with Apple</strong>, <strong>Sign in with Google</strong>, or your <strong>email address</strong> (with a password or a one-time sign-in link). Your account lives on our backend (hosted by Supabase) and holds: your <strong>email address</strong>; your <strong>name</strong>, if Apple or Google shares it with us (with Sign in with Apple you can choose to hide your email, and Apple then gives us a private relay address); which sign-in method you used and its account ID at Apple or Google; a password hash if you set a password (we never see or store the password itself); and sign-in times. Your account links your brand tokens, notification settings and subscription to you, so they follow you to a new phone, on iPhone or Android. We use your email only to sign you in, send sign-in, confirmation and password-reset emails, and answer you if you contact us; never for ads, and we do not sell it. The brand learns your brand account ID for the connection, as with any app you connect to it. The app keeps its sign-in token in the phone's secure storage. Testers who used an earlier beta had an anonymous account (a random ID, no email); when they first sign in, its connections and settings are moved to their new account and the anonymous account is deleted.</p>
-
-    <h3>e. Settings stored on your phone</h3>
-    <p>Your app settings stay on your phone: which sources are connected, your preferred source per metric, and whether sample (demo) data is shown.</p>
-
-    <h3>f. Debug reports (only if you send one)</h3>
-    <p>The app keeps a short log of connection steps on your phone to help fix problems. If you tap <em>Share debug report</em>, your phone's share sheet opens and <strong>you choose</strong> where to send it. The report contains the app version, phone model and Android version, connection statuses, permission names, the names of apps that shared data, counts, and error messages. It is designed to <strong>never include health values</strong> (no step counts, heart rates, sleep times, weights, etc.).</p>
-
-    <h3>g. Feedback and contact</h3>
-    <p>If you email us, fill in the beta sign-up form, or use a beta feedback form (if we share one), we receive what you write and your email address if you provide it.</p>
-
-    <h3>h. Subscriptions</h3>
-    <p>Strapd Premium is a subscription (with a free trial) bought through the Apple App Store or Google Play. Apple or Google handles payment; <strong>we never see your card details</strong>. We use RevenueCat to check whether your subscription is active. RevenueCat receives your Strapd account ID (a random ID, not your email), the store's purchase receipt (product, price, dates, trial and renewal status) and basic device info, and handles it under its own privacy policy. Trial-ending reminders are local notifications scheduled on your phone.</p>
-    <h3>i. Push notifications</h3>
-    <p>If you allow notifications, the app sends our backend your Expo push token, platform (iOS or Android), your chosen morning-message time and your time zone, so we can send your good-morning notification. Messages are delivered through Expo's push service and Apple Push Notification service or Firebase Cloud Messaging. Notification content does not include your health values. Turning notifications off removes the token from our server.</p>
-    <h3>What we do not collect</h3>
-    <p>No location or GPS routes, no contacts, no photos, no advertising ID, and no analytics, advertising or crash-reporting SDKs.</p>
-
-    <h2>2. How we use information</h2>
-    <ul>
-      <li>To show your dashboard, trends, baselines and data sources.</li>
-      <li>To connect and disconnect the sources you choose.</li>
-      <li>To fix problems you report and improve the features you see in the app.</li>
-      <li>To communicate with you about the beta if you contacted us or signed up.</li>
-    </ul>
-    <p>We do not use health data for advertising or marketing, we do not sell it, and we do not use it to make decisions about credit, insurance, or employment.</p>
-
-    <h2>3. Who we share information with</h2>
-    <table>
-      <tr><th>Recipient</th><th>What and why</th></tr>
-      <tr><td>Supabase</td><td>Hosts our backend, your Strapd account (email, name if shared, sign-in method) and your encrypted brand tokens; your push token and notification settings; processes requests between the app and the brands you connect. Standard server logs may record request times and errors.</td></tr>
-      <tr><td>RevenueCat, Apple App Store, Google Play</td><td>Process subscription purchases and tell the app whether your subscription is active. They receive your Strapd account ID (a random ID, not your email) and purchase records, never health data.</td></tr>
-      <tr><td>Expo, Apple (APNs), Google (Firebase Cloud Messaging)</td><td>Deliver push notifications using your push token. No health values.</td></tr>
-      <tr><td>The brands you connect</td><td>You sign in with them directly. They learn that you connected Strapd, and we send them your token to fetch your data, and a revoke request when you disconnect.</td></tr>
-      <tr><td>Our email provider (Strapd Support inbox) and Google Forms (beta sign-up form, and a feedback form if we share one)</td><td>Only if you email us, sign up for the beta, or use a feedback form.</td></tr>
-      <tr><td>Legal and safety</td><td>If required by law, or to protect users' safety or investigate abuse.</td></tr>
-      <tr><td>A successor</td><td>If the app is transferred as part of a merger or acquisition, subject to this policy.</td></tr>
-    </table>
-    <p>We share Health Connect data with no one. <strong>Share my week</strong> is yours to use: only when you tap Share, the app makes an image of your last 7 days on your phone (each number labeled with the device that measured it) and hands it to the app you pick in your phone's share sheet. We never receive or keep that image. We do not sell personal information, and we do not "share" it for cross-context behavioral advertising.</p>
-
-    <h2>4. Retention and deletion</h2>
-    <ul>
-      <li><strong>Health Connect data</strong> is not stored by us. It stays in Health Connect, which you control in Android settings.</li>
-      <li><strong>On your phone:</strong> settings and the debug log stay until you tap <em>Me → Delete all my data</em> or uninstall the app. The debug log keeps only the most recent 300 entries.</li>
-      <li><strong>Brand connections (rolling out):</strong> your encrypted tokens are kept while the brand is connected. <em>Disconnect</em> revokes access at the brand where supported and deletes the tokens from our server right away. New-data notices are deleted within 7 days. We hold no copy of brand health data to delete. Data the brand itself stores stays under that brand's own policy.</li>
-      <li><strong>Full deletion of server-side data</strong> (your account, email, name, push token, subscription link and any brand tokens): tap <em>Me → Delete account</em> in the app. This deletes your account and that data from our server right away (backups roll off within 30 days). You can also email us and we will do it within 30 days. <strong>Deleting your account does not cancel your subscription</strong>: cancel it in your App Store or Google Play settings. Purchase records Apple, Google and RevenueCat must keep for tax and accounting stay under their policies. <em>Sign out</em> only removes the account from that phone.</li>
-      <li>Beta feedback and emails are kept until the beta ends, then deleted within 90 days, unless you ask us to delete them sooner.</li>
-    </ul>
-    <p>To stop all access, you can also revoke Strapd's permissions in Health Connect (Android Settings → Health Connect → App permissions) and uninstall the app.</p>
-
-    <h2>5. Security</h2>
-    <p>All connections between the app, our backend and the brands use HTTPS. Brand tokens are encrypted at rest on our server, and our brand client secrets are held only on the server, never in the app. The app's sign-in token is kept in the phone's encrypted secure storage. Access to our backend is limited to the operator. No method is 100% secure; if a breach affects your data, we will notify you as required by law, including the FTC Health Breach Notification Rule.</p>
-
-    <h2>6. Your choices and rights</h2>
-    <ul>
-      <li>Allow or deny each Health Connect or Apple Health data type, and change it anytime.</li>
-      <li>Turn notifications on or off, and manage or cancel your subscription in your App Store or Google Play account settings.</li>
-      <li>Connect or disconnect any brand account.</li>
-      <li>Sign out, or delete your Strapd account in the app (Me → Delete account).</li>
-      <li>Ask us for a copy of, or deletion of, data we hold about you, by email.</li>
-      <li>Depending on where you live (for example Washington, Nevada, California, Connecticut), you may have additional rights over consumer health data, including access, deletion and withdrawal of consent. We will honor these requests within the time the law requires (for example 45 days).</li>
-    </ul>
-
-    <h2>7. Children</h2>
-    <p>Strapd is for adults. You must be <strong>18 or older</strong> to use the beta. We do not knowingly collect data from anyone under 18. If you believe a minor has used the app, contact us and we will delete the data.</p>
-
-    <h2>8. Where data is processed</h2>
-    <p>The beta is offered in the United States. Data handled by our backend (Supabase) is processed in the United States. Brands process your data under their own policies, possibly outside the US (Withings in the European Union; Ultrahuman is based in India). (Our Supabase project is in the US East region.)</p>
-
-    <h2>9. Not medical advice</h2>
-    <p>Strapd is a wellness app, not a medical device. It does not diagnose, treat, cure or prevent any disease. Talk to a healthcare professional about your health.</p>
-
-    <h2>10. Changes</h2>
-    <p>We will post changes here and update the date above. If a change materially affects how we use health data, we will tell you in the app and, where required, ask for your consent first.</p>
-
-    <h2>11. Contact</h2>
-    <p>Westley Adelman (individual operator), United States<br>
-    Email: <a href="mailto:strapd@mail.grokbot.com">strapd@mail.grokbot.com</a></p>
+<p class="muted">Effective date: December 25, 2026. Replaces the Privacy Policy effective November 3, 2026.</p>
+<p>This policy describes how Strapd works during the closed beta and at v1.0.</p>
+<p>This policy explains how the Strapd app ("Strapd", "the app", "we", "us") handles your information. Strapd is operated by <strong>Westley Adelman</strong>, an individual, in the United States. Contact: <a href="mailto:strapd@mail.grokbot.com">strapd@mail.grokbot.com</a>.</p>
+<div class="card">
+<h2 style="margin-top:0">The short version</h2>
+<ul>
+<li>Strapd shows your wearable and health data in one dashboard. That is the only thing we use it for.</li>
+<li>Data you share from Health Connect or Apple Health is read on your phone and is <strong>not sent to our servers</strong>. Strapd does not read or collect GPS workout routes or location.</li>
+<li>If you sign in to a brand (Polar, Oura and Withings now; WHOOP later), it gives us a sign-in token. We keep it encrypted on our server and use it only to fetch your data when the app asks. We don't keep a copy of that health data on our server; the only thing we keep about it is a short "new data is ready" notice, deleted within 7 days.</li>
+<li>We do not sell your data, show ads, or use advertising, analytics or crash-reporting trackers. We do not share health data with data brokers.</li>
+<li>You sign in with Apple, Google or your email. We keep your email (and your name if Apple or Google shares it) only to run your account.</li>
+<li>You can disconnect any source, and delete your account and all of the app's data, at any time from the app (Me → Delete account).</li>
+</ul>
+</div>
+<h2>1. Information the app uses</h2>
+<h3>a. Health and fitness data from Health Connect (Android)</h3>
+<p>With your permission, the app <strong>reads</strong> these Health Connect data types: steps, active calories burned, total calories burned, heart rate, resting heart rate, heart rate variability, sleep sessions and stages, VO2 max, weight, body fat, exercise sessions, distance, elevation gained, cycling power, oxygen saturation (SpO2), respiratory rate and hydration. The app does not read exercise routes (GPS workout routes). You choose which types to allow in Health Connect's permission screen, and you can change that at any time. The app <strong>never writes</strong> data to Health Connect.</p>
+<p>We use this data only to show your dashboard, trends, comparisons with your own baseline, workout details, and where each number came from (for example, "from Garmin Connect"). The app reads it on your phone, including in the background when it prepares workout notifications if you allow background access. It is held on your phone and is <strong>not uploaded to us or anyone else</strong>. To show the source of each number, the app also sees which apps wrote the data (their package names, such as `com.garmin.android.apps.connectmobile`).</p>
+<p><strong>Health Connect Limited Use.</strong> The use of information received from Health Connect will adhere to the <a href="https://support.google.com/googleplay/android-developer/answer/16558241">Health Connect Permissions policy</a>, including the Limited Use requirements. In particular, we use Health Connect data only to provide the features you see in the app; we do not transfer it to third parties except with your explicit consent, for security purposes, to comply with law, or as part of a merger or acquisition; and we never transfer, sell or use it for advertising, for data brokers or information resellers, to determine credit-worthiness, insurance or employment, or with any product that may qualify as a medical device.</p>
+<h3>b. Apple Health (iPhone)</h3>
+<p>On iPhone, with your permission, the app reads the matching Apple Health (HealthKit) data types (activity, workouts, heart rate, HRV, sleep, SpO2, calories, elevation, cycling power and body measurements) on your phone, under the same rules as Health Connect above: it is not uploaded to our servers, and the app never writes to Apple Health. The app does not read workout routes (GPS points). Data from Apple Health is never used for advertising or marketing, never sold, never shared with third parties for those purposes, never shared with data brokers, and never stored in iCloud by us. We do not use Apple Health data for use-based data mining. You can change access anytime in iPhone Settings → Health → Data Access &amp; Devices.</p>
+<h3>c. Brand accounts you sign in to</h3>
+<p>You can connect a Polar, Oura or Withings account directly, without any third-party data aggregator. WHOOP is planned and shows "Coming soon" until it is available. Garmin and other wearables that share data with Health Connect or Apple Health are supported only through Health Connect or Apple Health; we do not offer direct account sign-in for them.</p>
+<ul>
+<li><strong>Sign-in:</strong> you sign in on the brand's own page (OAuth). We never see your brand password. You choose what to share on the brand's consent screen; we ask only for read access to the data the dashboard shows (for example sleep, readiness or recovery, heart rate, HRV, activity and workouts).</li>
+<li><strong>Oura:</strong> we ask Oura for read access to daily summaries (sleep, readiness, activity, stress and resilience), heart rate (including daytime heart rate), workouts, sessions (such as meditation or breathing sessions you start in the Oura app), SpO2 (blood oxygen saturation during sleep) and heart health (Oura's cardiovascular age and VO2 max). We don't ask for your email or personal information (age, height, weight) or tags.</li>
+<li><strong>Withings:</strong> we ask Withings for read access to your basic account info (user.info, which Withings needs to identify the connection), measurements (user.metrics: weight and body composition, heart rate, SpO2 and temperature), activity (user.activity: steps, distance and calories) and sleep (user.sleepevents: sleep summaries and the Withings Sleep Score). Withings tells our server when new data is ready (a notice only). Withings data is shown in the app as "Powered by Withings". Withings hosts this data in its own cloud in the European Union, and our server reads it from there; Withings handles it under its own privacy policy.</li>
+<li><strong>Tokens:</strong> the brand gives us an access token (and, for some brands, a refresh token). We store these tokens encrypted (AES-256-GCM) on our backend (hosted by Supabase) and use them only to fetch your own data from that brand. Tokens are never sent to your phone, shared, or used for anything else.</li>
+<li><strong>Your data:</strong> brand data is fetched when the app asks for it and passed straight to your phone. We do not keep a copy of your brand health data on our server. If a brand notifies us that new data is ready, we keep only that notice (which brand, which kind of data, and when), not the values, and delete it within 7 days. We also keep a small connection record (which brand, your account ID at that brand, whether it's connected, and when it was created, expires and was last used); it's deleted when you disconnect.</li>
+<li><strong>Disconnect:</strong> tapping Disconnect revokes our access at the brand where the brand supports it and deletes the tokens from our server. The app also deletes that brand's data from your phone right away.</li>
+</ul>
+<p>Some brands only share data with a paid membership (for example Oura Membership). Your use of each brand is also governed by that brand's own privacy policy and terms.</p>
+<h3>d. Your Strapd account</h3>
+<p>You sign in to Strapd with Sign in with Apple, Sign in with Google, or your email address (with a password or a one-time sign-in link). Your account lives on our backend (hosted by Supabase) and holds: your email address; your name, if Apple or Google shares it with us (with Sign in with Apple you can choose to hide your email, and Apple then gives us a private relay address); which sign-in method you used and its account ID at Apple or Google; a password hash if you set a password (we never see or store the password itself); and sign-in times. Your account links your brand tokens, notification settings, equipment list and subscription to you, so they follow you to a new phone, on iPhone or Android. We use your email only to sign you in, send sign-in, confirmation and password-reset emails, and answer you if you contact us; never for ads, and we do not sell it.</p>
+<h3>e. Settings and equipment stored on your phone and synced to your account</h3>
+<p>Your app settings stay on your phone: which sources are connected, your preferred source per metric, and whether sample (demo) data is shown. If you use the Equipment feature, the shoes or gear you add (brand, model, nickname, start date, starting distance, alert distance and which workouts used which gear) are kept on your phone and, when you are signed in, synced to your Strapd account on our server so they follow you to a new phone. Workout references in that list are identifiers (source and start time), not your health measurements.</p>
+<h3>f. Debug reports (only if you send one)</h3>
+<p>The app keeps a short log of connection steps on your phone to help fix problems. If you tap Share debug report, your phone's share sheet opens and you choose where to send it. The report contains the app version, phone model and OS version, connection statuses, permission names, the names of apps that shared data, counts, and error messages. It is designed to never include health values or location.</p>
+<h3>g. Feedback, beta sign-up and device requests</h3>
+<p>If you email us, fill in the beta sign-up form, or use a beta feedback form, we receive what you write and your email address if you provide it. If you use "Request a device" in the app, we receive the device name, category, optional note, optional reply email, app version and platform you submit.</p>
+<h3>h. Subscriptions</h3>
+<p>Strapd Premium is a subscription (with a 7-day free trial) bought through the Apple App Store or Google Play. Apple or Google handles payment; we never see your card details. We use RevenueCat to check whether your subscription is active. RevenueCat receives your Strapd account ID (a random ID, not your email), the store's purchase receipt (product, price, dates, trial and renewal status) and basic device info, and handles it under its own privacy policy. Trial-ending reminders are local notifications scheduled on your phone.</p>
+<h3>i. Push notifications</h3>
+<p>If you allow notifications, the app sends our backend your Expo push token, platform (iOS or Android), your chosen morning-message time and your time zone, so we can send your good-morning and workout notifications. To avoid duplicate workout notifications, our server also keeps a record of which workouts (by start time) have already triggered a notification. Messages are delivered through Expo's push service and Apple Push Notification service or Firebase Cloud Messaging. Notification content does not include your health values or location. Turning notifications off removes the token from our server.</p>
+<h3>j. AI insights</h3>
+<p>Strapd v1.0 does not use artificial intelligence to analyze your data, and does not send your data to any AI service. Trends and comparisons are calculated on your phone from your own data.</p>
+<h3>What we do not collect</h3>
+<p>No location or GPS workout routes, no contacts, no advertising ID, and no analytics, advertising or crash-reporting SDKs. We do not use your data to track you across other companies' apps or websites.</p>
+<h2>2. How we use information</h2>
+<ul>
+<li>To show your dashboard, trends, baselines, workout details and data sources.</li>
+<li>To connect and disconnect the sources you choose.</li>
+<li>To sync your account, equipment list and notification settings across your phones.</li>
+<li>To send the notifications you asked for.</li>
+<li>To manage your subscription status.</li>
+<li>To fix problems you report and improve the features you see in the app.</li>
+<li>To communicate with you about the beta or support if you contacted us or signed up.</li>
+</ul>
+<p>We do not use health data for advertising or marketing, we do not sell it, and we do not use it to make decisions about credit, insurance, or employment.</p>
+<h2>3. Who we share information with</h2>
+<table>
+<thead>
+<tr>
+<th>Recipient</th>
+<th>What and why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Supabase</td>
+<td>Hosts our backend (United States, US East region): your Strapd account (email, name if shared, sign-in method), your encrypted brand tokens, your push token and notification settings, your synced equipment list, and requests between the app and the brands you connect. Standard server logs may record request times and errors.</td>
+</tr>
+<tr>
+<td>RevenueCat, Apple App Store, Google Play</td>
+<td>Process subscription purchases and tell the app whether your subscription is active. They receive your Strapd account ID (a random ID, not your email) and purchase records, never health data.</td>
+</tr>
+<tr>
+<td>Expo (EAS and push service), Apple (APNs), Google (Firebase Cloud Messaging)</td>
+<td>Deliver push notifications using your push token. No health values.</td>
+</tr>
+<tr>
+<td>Apple (Sign in with Apple), Google (Sign in with Google)</td>
+<td>If you choose them to sign in, they confirm your identity to us and share your email (or Apple relay email) and, if you choose, your name.</td>
+</tr>
+<tr>
+<td>The brands you connect</td>
+<td>You sign in with them directly. They learn that you connected Strapd, and we send them your token to fetch your data, and a revoke request when you disconnect.</td>
+</tr>
+<tr>
+<td>Our email provider (Strapd Support inbox) and Google Forms (beta sign-up form, and a feedback form if we share one)</td>
+<td>Only if you email us, sign up for the beta, or use a feedback form.</td>
+</tr>
+<tr>
+<td>Legal and safety</td>
+<td>If required by law, or to protect users' safety or investigate abuse.</td>
+</tr>
+<tr>
+<td>A successor</td>
+<td>If the app is transferred as part of a merger or acquisition, subject to this policy and, for consumer health data, your consent where the law requires it.</td>
+</tr>
+</tbody>
+</table>
+<p>We share Health Connect and Apple Health data with no one; it stays on your phone. Share images are yours to use: only when you tap Share, the app makes an image on your phone and hands it to the app you pick in your phone's share sheet. We never receive or keep that image. We do not sell personal information, and we do not "share" it for cross-context behavioral advertising. GitHub Pages hosts our website, privacy policy and terms; it does not receive app data.</p>
+<h2>4. Retention and deletion</h2>
+<ul>
+<li>Health Connect and Apple Health data is not stored by us. It stays in Health Connect or Apple Health, which you control in your phone's settings.</li>
+<li>On your phone: settings, equipment and the debug log stay until you delete them in the app or uninstall the app. The debug log keeps only the most recent 300 entries.</li>
+<li>Brand connections: your encrypted tokens are kept while the brand is connected. Disconnect revokes access at the brand where supported and deletes the tokens from our server right away. New-data notices are deleted within 7 days. We hold no copy of brand health data to delete.</li>
+<li><strong>Delete account (in the app):</strong> go to <strong>Me → Delete account</strong> and confirm. The app disconnects every brand (revoking access at the brand where supported), stops notifications, and deletes your account and the server data linked to it (your email, name, brand tokens, connection records, push token, equipment list, device requests and subscription link) right away, then removes Strapd data from that phone. Backups roll off within 30 days.</li>
+<li><strong>Delete without the app:</strong> if you no longer have the app, email <a href="mailto:strapd@mail.grokbot.com">strapd@mail.grokbot.com</a> from the email address on your account (or tell us that address), and we will delete your account and server data within 7 business days.</li>
+<li><strong>Delete my Strapd data:</strong> Me → Delete my Strapd data disconnects every brand, deletes our brand tokens on the server, and removes Strapd settings and data from that phone, but does <strong>not</strong> delete your Strapd account. Use Delete account to remove the account too.</li>
+<li>Deleting your account does not cancel your subscription: cancel it in your App Store or Google Play settings. Purchase records Apple, Google and RevenueCat must keep for tax and accounting stay under their policies. Sign out only removes the account from that phone.</li>
+<li>Beta feedback, device requests and emails are kept until they are no longer needed to answer you, and in any case no longer than 12 months after the beta ends, unless you ask us to delete them sooner.</li>
+</ul>
+<h2>5. Security</h2>
+<p>All connections between the app, our backend and the brands use HTTPS. Brand tokens are encrypted at rest on our server, and our brand client secrets are held only on the server, never in the app. The app's sign-in token is kept in the phone's encrypted secure storage. Access to our backend is limited to the operator. No method is 100% secure; if a breach affects your data, we will notify you and regulators as required by law, including the FTC Health Breach Notification Rule and applicable state breach laws.</p>
+<h2>6. Your choices and rights</h2>
+<ul>
+<li>Allow or deny each Health Connect or Apple Health data type, and change it anytime.</li>
+<li>Turn notifications on or off, and manage or cancel your subscription in your App Store or Google Play account settings.</li>
+<li>Connect or disconnect any brand account.</li>
+<li>Sign out, or delete your Strapd account in the app (Me → Delete account).</li>
+<li>Ask us for a copy of, correction of, or deletion of data we hold about you, by email.</li>
+<li>Depending on where you live (for example Washington, Nevada, California, Connecticut), you may have additional rights, described in sections 7 and 8. We will respond within the time the law requires (for example 45 days under California and Washington law), and we will not discriminate against you for exercising your rights.</li>
+</ul>
+<h2>7. Consumer Health Data notices (Washington and Nevada)</h2>
+<p>This section applies to "consumer health data" under the Washington My Health My Data Act and Nevada's consumer health data law (SB 370), and supplements the rest of this policy.</p>
+<h3>a. Categories of consumer health data we collect</h3>
+<ul>
+<li>Health and fitness measurements you allow Strapd to read from Health Connect, Apple Health, or a brand account you connect: activity (steps, distance, calories, exercise sessions, elevation, power), heart data (heart rate, resting heart rate, HRV), sleep, body measurements (weight, body fat), hydration, and readings such as SpO2, respiratory rate, VO2 max, and temperature where your device records them.</li>
+<li>Brand scores and insights, such as sleep, readiness and recovery scores.</li>
+<li>Information you choose to send us in feedback, support emails or device requests that reveals health information.</li>
+</ul>
+<h3>b. Sources</h3>
+<p>You and your devices, through Health Connect, Apple Health, and the brand accounts you connect; and you directly, when you contact us.</p>
+<h3>c. Purposes and consent</h3>
+<p>We collect and use consumer health data only to provide the Strapd features you see and choose, as described in section 2, or as required or allowed by law. By granting Health Connect or Apple Health permissions, or connecting a brand account, you consent to that collection and use. We will ask for your separate consent before using consumer health data for any other purpose. You can withdraw consent at any time by turning off permissions, disconnecting a brand, or deleting your account.</p>
+<h3>d. Sharing</h3>
+<p>We do not sell consumer health data. We do not share consumer health data with third parties, except for service providers that process it for us under contract (Supabase hosts encrypted brand tokens and account data, not your health measurements), or as required by law. We will not share consumer health data with any other third party without your separate, opt-in authorization.</p>
+<h3>e. Your rights</h3>
+<p>You may ask us to confirm whether we collect, share or sell your consumer health data; to access it; to receive a list of third parties and affiliates with whom we have shared it; to withdraw consent; and to delete it. Email <a href="mailto:strapd@mail.grokbot.com">strapd@mail.grokbot.com</a>. Because health measurements stay on your phone, you can also delete them by deleting the app's data or uninstalling it. If we decline a request, you may appeal by replying to our decision. Washington residents may also contact the Washington State Attorney General.</p>
+<h2>8. California privacy notice (CCPA/CPRA)</h2>
+<p>This section applies to California residents. In the last 12 months we collected these categories of personal information: identifiers (email, name, account IDs, push token); commercial information (subscription status and purchase records); internet or device activity limited to app version, platform and error logs; and <strong>sensitive personal information</strong>, including account log-in credentials (stored as a password hash) and health information. We use sensitive personal information only to provide Strapd's features, and not to infer characteristics about you. We do not sell or share personal information, and we have not done so in the last 12 months. We do not knowingly sell or share the personal information of consumers under 16. California residents may request access, correction, deletion, and information about our practices, and may use an authorized agent. Contact <a href="mailto:strapd@mail.grokbot.com">strapd@mail.grokbot.com</a>.</p>
+<h2>9. Children</h2>
+<p>Strapd is for adults. You must be 18 or older to use Strapd. We do not knowingly collect data from anyone under 18. If you believe a minor has used the app, contact us and we will delete the data.</p>
+<h2>10. Where data is processed</h2>
+<p>Strapd is offered in the United States. Data handled by our backend (Supabase) is processed in the United States. Brands process your data under their own policies, possibly outside the US (Withings in the European Union).</p>
+<h2>11. Not medical advice</h2>
+<p>Strapd is a wellness and fitness app, not a medical device. It does not diagnose, treat, cure, monitor or prevent any disease. Talk to a healthcare professional about your health.</p>
+<h2>12. Changes</h2>
+<p>We will post changes here and update the date above. If a change materially affects how we use health or consumer health data, we will tell you in the app and, where required, ask for your consent first.</p>
+<h2>13. Contact</h2>
+<p>Westley Adelman (individual operator), United States
+Email: <a href="mailto:strapd@mail.grokbot.com">strapd@mail.grokbot.com</a></p>
   </main>
   <footer>
-    <p><a href="./">Home</a> · <a href="terms.html">Terms of Service</a></p>
-    
+    <p><a href="./">Home</a> · <a href="terms.html">Terms of Service</a> · <a href="delete-account.html">Delete Account</a></p>
   </footer>
 </body>
 </html>
