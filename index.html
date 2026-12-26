@@ -1058,6 +1058,208 @@
       font-weight: 500;
     }
 
+
+    /* Native beta waitlist */
+    .waitlist-badges {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px 10px;
+      margin-bottom: 10px;
+    }
+    .age-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 9px;
+      border-radius: 999px;
+      border: 1px solid var(--purple-line);
+      background: var(--purple-dim);
+      color: var(--purple);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .waitlist-form {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-top: 4px;
+    }
+    .waitlist-form .field { margin: 0; padding: 0; border: 0; min-width: 0; }
+    .waitlist-form label,
+    .waitlist-form legend {
+      display: block;
+      margin: 0 0 7px;
+      padding: 0;
+      color: var(--text-soft);
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .waitlist-form input[type="email"],
+    .waitlist-form input[type="text"] {
+      width: 100%;
+      background: #000000;
+      color: var(--text);
+      border: 1px solid var(--line-strong);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font: inherit;
+      font-size: 15px;
+      outline: none;
+    }
+    .waitlist-form input[type="email"]::placeholder,
+    .waitlist-form input[type="text"]::placeholder { color: var(--dim); }
+    .waitlist-form input[type="email"]:focus,
+    .waitlist-form input[type="text"]:focus {
+      border-color: var(--emerald);
+      box-shadow: 0 0 0 3px rgba(61, 214, 140, 0.22);
+    }
+    .field-help {
+      margin: 7px 0 0;
+      color: var(--muted);
+      font-size: 12.5px;
+      line-height: 1.45;
+    }
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .pill {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      margin: 0;
+      cursor: pointer;
+    }
+    .pill input {
+      position: absolute;
+      opacity: 0;
+      width: 1px;
+      height: 1px;
+      margin: 0;
+    }
+    .pill span {
+      display: inline-flex;
+      align-items: center;
+      min-height: 38px;
+      padding: 8px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--line-strong);
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--text-soft);
+      font-size: 13px;
+      font-weight: 600;
+      line-height: 1.2;
+    }
+    .pill:hover span { border-color: rgba(255, 255, 255, 0.28); color: var(--text); }
+    .pill input:checked + span {
+      background: var(--emerald-dim);
+      border-color: var(--emerald-line);
+      color: var(--emerald);
+    }
+    .pill input:focus-visible + span {
+      outline: 2px solid var(--emerald);
+      outline-offset: 2px;
+    }
+    .other-wearable { margin-top: 10px; }
+    .confirm-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin: 0;
+      color: var(--text-soft);
+      font-size: 13px;
+      font-weight: 500;
+      line-height: 1.5;
+      cursor: pointer;
+    }
+    .confirm-row input {
+      appearance: none;
+      -webkit-appearance: none;
+      flex: 0 0 auto;
+      width: 18px;
+      height: 18px;
+      margin: 2px 0 0;
+      border-radius: 5px;
+      border: 1px solid var(--line-strong);
+      background: #000000;
+      display: grid;
+      place-content: center;
+    }
+    .confirm-row input::after {
+      content: "";
+      width: 9px;
+      height: 5px;
+      border-left: 2px solid #03190E;
+      border-bottom: 2px solid #03190E;
+      transform: rotate(-45deg) translate(1px, -1px);
+      opacity: 0;
+    }
+    .confirm-row input:checked {
+      background: var(--emerald);
+      border-color: var(--emerald);
+    }
+    .confirm-row input:checked::after { opacity: 1; }
+    .confirm-row input:focus-visible {
+      outline: 2px solid var(--emerald);
+      outline-offset: 2px;
+    }
+    .confirm-row a, .waitlist-legal a, .waitlist-success a {
+      color: var(--emerald);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    .hp {
+      position: absolute;
+      left: -10000px;
+      top: auto;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+    }
+    .waitlist-form .btn { width: 100%; }
+    .waitlist-form .btn[disabled] { opacity: 0.7; cursor: wait; transform: none; }
+    .form-status {
+      margin: 0;
+      min-height: 0;
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: var(--coral);
+    }
+    .form-status:empty { display: none; }
+    .waitlist-success {
+      border: 1px solid var(--emerald-line);
+      background: var(--emerald-dim);
+      border-radius: 14px;
+      padding: 16px 16px 14px;
+    }
+    .waitlist-success h3 {
+      margin: 0 0 8px;
+      font-size: 18px;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .waitlist-success p {
+      margin: 0;
+      color: var(--text-soft);
+      font-size: 14px;
+      line-height: 1.55;
+    }
+    .waitlist-legal {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      margin: 10px 0 0;
+      font-size: 13px;
+    }
+    .cta-panel .micro-note a { color: var(--emerald); text-decoration: underline; text-underline-offset: 2px; }
+    @media (max-width: 680px) {
+      .pill span { min-height: 40px; }
+    }
+
     /* Responsive */
     @media (max-width: 1024px) {
       .hero-grid { grid-template-columns: 1fr; padding: 48px 0 44px; gap: 36px; }
@@ -1514,23 +1716,72 @@
   <section id="early-access" class="elev" style="border-bottom:1px solid var(--line);">
     <div class="wrap">
       <div class="split-grid">
-        <div class="cta-panel">
+        <div class="cta-panel waitlist-panel">
           <div>
-            <div class="eyebrow" style="margin-bottom:10px;">18+ Early Access Waitlist</div>
-            <h2>Get early access before v1.0 launches.</h2>
-            <p class="panel-copy">We&rsquo;re inviting the next wave of iOS and Android multi-wearable athletes into our closed beta. Sign up in about two minutes to share your platform and get first access ahead of March 2027.</p>
-          </div>
-          <div>
-            <div class="cta-row" style="margin-bottom:0;">
-              <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSdQPRYeNYy8Bpv2zHQMIC6A3QbJc37Y7RtNrUAy3v4HcDPYcA/viewform" target="_blank" rel="noopener noreferrer">
-                Request Beta Access
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
-                </svg>
-              </a>
-              <a class="btn btn-ghost" href="mailto:strapd@mail.grokbot.com?subject=Strapd%20Beta%20Access">Email Beta Team</a>
+            <div class="waitlist-badges">
+              <div class="eyebrow" style="margin-bottom:0;">Early Access Waitlist</div>
+              <span class="age-badge">18+ &amp; US only</span>
             </div>
-            <p class="micro-note"><strong>Must be 18+ to join the waitlist.</strong> Waitlist emails are used solely for Strapd beta invites and launch updates&mdash;never sold, rented, or shared with third parties for marketing. Email strapd@mail.grokbot.com anytime to opt out or remove your waitlist entry.</p>
+            <h2>Get early access before v1.0 launches.</h2>
+            <p class="panel-copy">We&rsquo;re inviting the next wave of iOS and Android multi-wearable athletes into our closed beta. Join the waitlist to share your platform and get first access ahead of March 2027.</p>
+          </div>
+
+          <form id="beta-waitlist-form" class="waitlist-form" novalidate>
+            <div class="field">
+              <label for="waitlist-email">Email</label>
+              <input id="waitlist-email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="254" placeholder="you@email.com" aria-describedby="email-help">
+              <p class="field-help" id="email-help">Use your Apple ID email for iOS TestFlight or Gmail for Android Closed Testing</p>
+            </div>
+
+            <fieldset class="field">
+              <legend>Platform</legend>
+              <div class="pill-row">
+                <label class="pill"><input type="radio" name="platform" value="ios" required><span>iOS</span></label>
+                <label class="pill"><input type="radio" name="platform" value="android"><span>Android</span></label>
+                <label class="pill"><input type="radio" name="platform" value="both"><span>Both</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="field">
+              <legend>Wearables used</legend>
+              <div class="pill-row">
+                <label class="pill"><input type="checkbox" name="wearables" value="Sports Watch"><span>Sports Watch</span></label>
+                <label class="pill"><input type="checkbox" name="wearables" value="Smart Ring"><span>Smart Ring</span></label>
+                <label class="pill"><input type="checkbox" name="wearables" value="Smart Scale"><span>Smart Scale</span></label>
+                <label class="pill"><input type="checkbox" name="wearables" value="Chest Strap / Bike Computer"><span>Chest Strap / Bike Computer</span></label>
+              </div>
+              <div class="other-wearable">
+                <label for="wearables-other">Other (optional)</label>
+                <input id="wearables-other" name="wearables_other" type="text" maxlength="120" placeholder="Other wearable, if any" autocomplete="off">
+              </div>
+            </fieldset>
+
+            <label class="confirm-row" for="confirm-18-us">
+              <input id="confirm-18-us" name="confirmed_18_us" type="checkbox" required>
+              <span>I confirm I am 18+ and located in the United States, and I agree to the <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a>.</span>
+            </label>
+
+            <div class="hp" aria-hidden="true">
+              <label for="website-honeypot">Website</label>
+              <input id="website-honeypot" name="website_honeypot" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <button type="submit" class="btn btn-primary" id="waitlist-submit">Join the waitlist</button>
+            <p class="form-status" id="waitlist-status" role="alert" aria-live="polite"></p>
+          </form>
+
+          <div class="waitlist-success" id="waitlist-success" hidden tabindex="-1">
+            <h3>You&rsquo;re on the waitlist.</h3>
+            <p id="waitlist-success-copy">We&rsquo;ll email your TestFlight or Android beta invite to the address you provided. You can opt out or request deletion anytime at <a href="mailto:strapd@mail.grokbot.com">strapd@mail.grokbot.com</a>.</p>
+          </div>
+
+          <div>
+            <p class="micro-note"><strong>18+ &amp; US only.</strong> Waitlist emails are used solely for Strapd beta invites and launch updates&mdash;never sold, rented, or shared with third parties for marketing. Email <a href="mailto:strapd@mail.grokbot.com">strapd@mail.grokbot.com</a> anytime to opt out or request deletion of your waitlist entry.</p>
+            <p class="waitlist-legal">
+              <a href="privacy.html">Privacy Policy</a>
+              <a href="terms.html">Terms of Service</a>
+              <a href="delete-account.html">Delete Account</a>
+            </p>
           </div>
         </div>
 
@@ -1623,6 +1874,93 @@
         document.body.removeChild(ta);
         cb();
       }
+    })();
+  </script>
+
+  <script>
+    (function () {
+      var form = document.getElementById("beta-waitlist-form");
+      var statusEl = document.getElementById("waitlist-status");
+      var successEl = document.getElementById("waitlist-success");
+      var submitBtn = document.getElementById("waitlist-submit");
+      if (!form || !statusEl || !successEl || !submitBtn) return;
+
+      var endpoint = "https://izbqmdbsokgyxnhgdapx.supabase.co/functions/v1/submit-beta-waitlist";
+      var emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+      function setStatus(message) {
+        statusEl.textContent = message || "";
+      }
+
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        setStatus("");
+
+        var email = (form.email.value || "").trim();
+        var platformInput = form.querySelector('input[name="platform"]:checked');
+        var platform = platformInput ? platformInput.value : "";
+        var confirmed = form.confirmed_18_us.checked;
+        var wearables = Array.prototype.map.call(
+          form.querySelectorAll('input[name="wearables"]:checked'),
+          function (input) { return input.value; }
+        );
+        var other = (form.wearables_other.value || "").trim();
+        var honeypot = (form.website_honeypot.value || "").trim();
+
+        if (!email || email.length > 254 || !emailRe.test(email)) {
+          setStatus("Enter a valid email address.");
+          form.email.focus();
+          return;
+        }
+        if (!platform) {
+          setStatus("Choose iOS, Android, or Both.");
+          return;
+        }
+        if (!confirmed) {
+          setStatus("Confirm that you are 18+ and located in the United States, and agree to the Privacy Policy and Terms of Service.");
+          form.confirmed_18_us.focus();
+          return;
+        }
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = "Joining…";
+
+        fetch(endpoint, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            email: email,
+            platform: platform,
+            wearables: wearables,
+            wearables_other: other,
+            confirmed_18_us: true,
+            website_honeypot: honeypot
+          })
+        }).then(function (res) {
+          return res.json().then(function (data) {
+            return { ok: res.ok, data: data || {} };
+          }).catch(function () {
+            return { ok: false, data: {} };
+          });
+        }).then(function (result) {
+          if (!result.ok || !result.data.ok) {
+            setStatus(result.data.message || "Something went wrong. Please try again.");
+            submitBtn.disabled = false;
+            submitBtn.textContent = "Join the waitlist";
+            return;
+          }
+          form.hidden = true;
+          successEl.hidden = false;
+          if (result.data.already_registered) {
+            successEl.querySelector("h3").textContent = "You’re already on the waitlist.";
+          }
+          successEl.focus();
+        }).catch(function () {
+          setStatus("Couldn’t reach the waitlist. Check your connection and try again.");
+          submitBtn.disabled = false;
+          submitBtn.textContent = "Join the waitlist";
+        });
+      });
     })();
   </script>
 </body>
