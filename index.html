@@ -11,7 +11,7 @@
 
   <!-- Open Graph -->
   <meta property="og:title" content="Strapd — One Clean Dashboard for Multi-Wearable Athletes">
-  <meta property="og:description" content="Sports watches, smart rings, smart scales, and equipment mileage unified on iOS and Android. Now in closed beta ahead of our March 2027 v1.0 launch.">
+  <meta property="og:description" content="Sports watches, smart rings, smart scales, and equipment mileage unified on iOS and Android. Our closed beta is now open. Public v1.0 is targeted for March 2027.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://sadboysaturday.github.io/strapd-site/">
   <meta property="og:site_name" content="Strapd">
@@ -1324,7 +1324,7 @@
     <div class="wrap hero-inner">
       <div class="hero-grid">
         <div>
-          <div class="eyebrow-pill"><span class="pulse-dot" aria-hidden="true"></span>iOS &amp; Android Closed Beta &middot; Launching March 2027</div>
+          <div class="eyebrow-pill"><span class="pulse-dot" aria-hidden="true"></span>iOS &amp; Android Closed Beta Now Open &middot; v1.0 Targeted for March 2027</div>
           <h1>All your wearables.<br><span class="accent">One clean morning</span> check-in.</h1>
           <p class="hero-sub">Strapd brings your sports watch, smart ring, and smart scale into one fast, true-black Organic Light-Emitting Diode (OLED) dashboard—with transparent per-device trends, automatic gear mileage tracking, and non-blocking workout share overlays. Built for iOS and Android from day one.</p>
           <div class="cta-row">
@@ -1719,11 +1719,11 @@
         <div class="cta-panel waitlist-panel">
           <div>
             <div class="waitlist-badges">
-              <div class="eyebrow" style="margin-bottom:0;">Early Access Waitlist</div>
+              <div class="eyebrow" style="margin-bottom:0;">Closed Beta Now Open</div>
               <span class="age-badge">18+ &amp; US only</span>
             </div>
-            <h2>Get early access before v1.0 launches.</h2>
-            <p class="panel-copy">We&rsquo;re inviting the next wave of iOS and Android multi-wearable athletes into our closed beta. Join the waitlist to share your platform and get first access ahead of March 2027.</p>
+            <h2>Apply now to help us test and shape Strapd.</h2>
+            <p class="panel-copy">Our closed beta is open now on iOS and Android. Apply below and share your platform to help us test and shape Strapd. Public v1.0 is targeted for March 2027.</p>
           </div>
 
           <form id="beta-waitlist-form" class="waitlist-form" novalidate>
@@ -1766,13 +1766,13 @@
               <input id="website-honeypot" name="website_honeypot" type="text" tabindex="-1" autocomplete="off">
             </div>
 
-            <button type="submit" class="btn btn-primary" id="waitlist-submit">Join the waitlist</button>
+            <button type="submit" class="btn btn-primary" id="waitlist-submit">Apply for the closed beta</button>
             <p class="form-status" id="waitlist-status" role="alert" aria-live="polite"></p>
           </form>
 
           <div class="waitlist-success" id="waitlist-success" hidden tabindex="-1">
-            <h3>You&rsquo;re on the waitlist.</h3>
-            <p id="waitlist-success-copy">We&rsquo;ll email your TestFlight or Android beta invite to the address you provided. You can opt out or request deletion anytime at <a href="mailto:strapd@mail.grokbot.com">strapd@mail.grokbot.com</a>.</p>
+            <h3>We&rsquo;ve received your application.</h3>
+            <p id="waitlist-success-copy">Thanks for applying. We review applications and email invites to accepted testers after intake. Applying does not give instant access. Android testers can start with our direct Android download; Google Play access will follow shortly after. You can opt out or request deletion anytime at <a href="mailto:strapd@mail.grokbot.com">strapd@mail.grokbot.com</a>.</p>
           </div>
 
           <div>
@@ -1946,19 +1946,19 @@
           if (!result.ok || !result.data.ok) {
             setStatus(result.data.message || "Something went wrong. Please try again.");
             submitBtn.disabled = false;
-            submitBtn.textContent = "Join the waitlist";
+            submitBtn.textContent = "Apply for the closed beta";
             return;
           }
           form.hidden = true;
           successEl.hidden = false;
           if (result.data.already_registered) {
-            successEl.querySelector("h3").textContent = "You’re already on the waitlist.";
+            successEl.querySelector("h3").textContent = "We already have your application.";
           }
           successEl.focus();
         }).catch(function () {
-          setStatus("Couldn’t reach the waitlist. Check your connection and try again.");
+          setStatus("Couldn’t submit your application. Check your connection and try again.");
           submitBtn.disabled = false;
-          submitBtn.textContent = "Join the waitlist";
+          submitBtn.textContent = "Apply for the closed beta";
         });
       });
     })();
