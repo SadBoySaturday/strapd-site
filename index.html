@@ -1088,6 +1088,22 @@
       margin-top: 4px;
     }
     .waitlist-form .field { margin: 0; padding: 0; border: 0; min-width: 0; }
+    .waitlist-form [hidden], #province-field[hidden] { display: none !important; }
+    .waitlist-form select {
+      width: 100%;
+      background: #000000;
+      color: var(--text);
+      border: 1px solid var(--line-strong);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font: inherit;
+      font-size: 15px;
+      outline: none;
+    }
+    .waitlist-form select:focus {
+      border-color: var(--emerald);
+      box-shadow: 0 0 0 3px rgba(61, 214, 140, 0.22);
+    }
     .waitlist-form label,
     .waitlist-form legend {
       display: block;
@@ -1720,7 +1736,7 @@
           <div>
             <div class="waitlist-badges">
               <div class="eyebrow" style="margin-bottom:0;">Closed Beta Now Open</div>
-              <span class="age-badge">18+ &amp; US only</span>
+              <span class="age-badge">US 18+ &middot; Canada 19+ (outside Quebec)</span>
             </div>
             <h2>Apply now to help us test and shape Strapd.</h2>
             <p class="panel-copy">Our closed beta is open now on iOS and Android. Apply below and share your platform to help us test and shape Strapd. Public v1.0 is targeted for March 2027.</p>
@@ -1756,9 +1772,36 @@
               </div>
             </fieldset>
 
+            <fieldset class="field">
+              <legend>Country</legend>
+              <div class="pill-row">
+                <label class="pill"><input type="radio" name="country" value="US" required><span>United States</span></label>
+                <label class="pill"><input type="radio" name="country" value="CA"><span>Canada</span></label>
+              </div>
+            </fieldset>
+            <div class="field" id="province-field" hidden>
+              <label for="province">Province or territory</label>
+              <select id="province" name="province">
+                <option value="">Choose your province or territory</option>
+                <option value="AB">Alberta</option>
+                <option value="BC">British Columbia</option>
+                <option value="MB">Manitoba</option>
+                <option value="NB">New Brunswick</option>
+                <option value="NL">Newfoundland and Labrador</option>
+                <option value="NS">Nova Scotia</option>
+                <option value="NT">Northwest Territories</option>
+                <option value="NU">Nunavut</option>
+                <option value="ON">Ontario</option>
+                <option value="PE">Prince Edward Island</option>
+                <option value="SK">Saskatchewan</option>
+                <option value="YT">Yukon</option>
+              </select>
+              <p class="field-help">The closed beta is not open in Quebec.</p>
+            </div>
+
             <label class="confirm-row" for="confirm-18-us">
               <input id="confirm-18-us" name="confirmed_18_us" type="checkbox" required>
-              <span>I confirm I am 18+ and located in the United States, and I agree to the <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a>.</span>
+              <span>I confirm I am 18 or older and live in the United States, or 19 or older and live in Canada outside Quebec, and I agree to the <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a>.</span>
             </label>
 
             <div class="hp" aria-hidden="true">
@@ -1776,7 +1819,7 @@
           </div>
 
           <div>
-            <p class="micro-note"><strong>18+ &amp; US only.</strong> Waitlist emails are used solely for Strapd beta invites and launch updates&mdash;never sold, rented, or shared with third parties for marketing. Email <a href="mailto:strapd@mail.grokbot.com">strapd@mail.grokbot.com</a> anytime to opt out or request deletion of your waitlist entry.</p>
+            <p class="micro-note"><strong>US 18+ &middot; Canada 19+ (outside Quebec).</strong> We use your email for beta invites and setup instructions. US applicants also get launch updates; we don't send marketing emails to Canadian applicants. We never sell, rent, or share your email with third parties for marketing. Email <a href="mailto:strapd@mail.grokbot.com">strapd@mail.grokbot.com</a> anytime to opt out or request deletion of your waitlist entry.</p>
             <p class="waitlist-legal">
               <a href="privacy.html">Privacy Policy</a>
               <a href="terms.html">Terms of Service</a>
@@ -1892,6 +1935,19 @@
         statusEl.textContent = message || "";
       }
 
+      var provinceField = document.getElementById("province-field");
+      function syncProvince() {
+        var ca = form.querySelector('input[name="country"][value="CA"]');
+        var show = !!(ca && ca.checked);
+        if (provinceField) provinceField.hidden = !show;
+        var sel = document.getElementById("province");
+        if (sel && !show) sel.value = "";
+      }
+      Array.prototype.forEach.call(form.querySelectorAll('input[name="country"]'), function (input) {
+        input.addEventListener("change", syncProvince);
+      });
+      syncProvince();
+
       form.addEventListener("submit", function (event) {
         event.preventDefault();
         setStatus("");
@@ -1900,6 +1956,10 @@
         var platformInput = form.querySelector('input[name="platform"]:checked');
         var platform = platformInput ? platformInput.value : "";
         var confirmed = form.confirmed_18_us.checked;
+        var countryInput = form.querySelector('input[name="country"]:checked');
+        var country = countryInput ? countryInput.value : "";
+        var provinceEl = document.getElementById("province");
+        var province = provinceEl ? (provinceEl.value || "") : "";
         var wearables = Array.prototype.map.call(
           form.querySelectorAll('input[name="wearables"]:checked'),
           function (input) { return input.value; }
@@ -1916,8 +1976,19 @@
           setStatus("Choose iOS, Android, or Both.");
           return;
         }
+        if (!country) {
+          setStatus("Choose United States or Canada.");
+          var firstCountry = form.querySelector('input[name="country"]');
+          if (firstCountry) firstCountry.focus();
+          return;
+        }
+        if (country === "CA" && !province) {
+          setStatus("Choose your province or territory.");
+          if (provinceEl) provinceEl.focus();
+          return;
+        }
         if (!confirmed) {
-          setStatus("Confirm that you are 18+ and located in the United States, and agree to the Privacy Policy and Terms of Service.");
+          setStatus("Confirm that you meet the age and location requirement, and agree to the Privacy Policy and Terms of Service.");
           form.confirmed_18_us.focus();
           return;
         }
@@ -1934,6 +2005,8 @@
             wearables: wearables,
             wearables_other: other,
             confirmed_18_us: true,
+            country: country,
+            province: country === "CA" ? province : null,
             website_honeypot: honeypot
           })
         }).then(function (res) {
